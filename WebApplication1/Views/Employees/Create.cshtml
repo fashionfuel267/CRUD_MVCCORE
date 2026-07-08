@@ -1,0 +1,27 @@
+﻿@model WebApplication1.Models.Employee
+
+<div>
+   <form asp-action="Create" asp-controller="Employees" method="post">
+<div >
+        <label asp-for="@Model.Name"></label>
+        <input asp-for="@Model.Name" />
+    </div>
+    <div>
+        <label asp-for="@Model.Position"></label>
+        <input asp-for="@Model.Position" />
+    </div>
+    <div>
+        <label asp-for="@Model.HireDate"></label>
+        <input asp-for="@Model.HireDate" />
+    </div>
+    <div>
+        <label asp-for="@Model.Salary"></label>
+        <input asp-for="@Model.Salary" />
+    </div>
+    <div>
+         
+        <input  type="submit" value="Save" class="btn btn-primary" />
+    </div>
+    
+    </form>
+</div>
